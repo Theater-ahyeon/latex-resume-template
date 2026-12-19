@@ -6,6 +6,33 @@
 
 > 这是脱敏示例。姓名、联系方式、学校、日期、竞赛和开源贡献均为占位内容；使用前请按真实经历修改，不要直接作为个人履历投递。
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+Anonymized editable XeLaTeX resume template
+
+| | |
+| --- | --- |
+| Primary technology | Project repository |
+| Default branch | `main` |
+| Local start | `See the sections below for the project-specific entry point.` |
+
+### Repository map
+
+```text
+assets/
+main.pdf
+main.tex
+preview.png
+README.md
+```
+
+### Documentation
+
+Continue with the detailed sections in this README.
+
+---
 ## 本地编译
 
 安装 MiKTeX 或 TeX Live 后，在仓库目录运行：
